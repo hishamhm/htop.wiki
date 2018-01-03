@@ -1,3 +1,5 @@
+Translations: [日本語](http://nlpex.hatenablog.com/entry/2018/01/03/155025)
+
 On macOS, some process information (CPU/memory usage, process state, etc) is not available:
 
 ```
