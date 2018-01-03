@@ -50,7 +50,7 @@ lrwxr-xr-x 1 wsh  admin     29 Jan  2 18:29 /usr/local/bin/htop -> ../Cellar/hto
 
 Now `htop` works fine without `sudo`!
 
-This is what built-in command `top` does:
+This is what `top` does:
 
 ```bash
 ls -l /usr/bin/top
