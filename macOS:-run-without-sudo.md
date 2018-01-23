@@ -39,7 +39,7 @@ $ ls -l /usr/local/Cellar/htop/2.0.2/bin/htop
 Then setuid and `chown` it:
 
 ```bash
-$ chown root:wheel /usr/local/bin/htop
+$ chmod u+s /usr/local/bin/htop
 
 $ sudo chown root:wheel /usr/local/bin/htop
 
