@@ -1,5 +1,10 @@
 Translations: [日本語](http://nlpex.hatenablog.com/entry/2018/01/03/155025)
 
+---
+**CAUTION**  
+As @ryenus and @dos1 mentioned in https://github.com/hishamhm/htop/issues/682, be aware of **security risks** in the method described here.
+
+---
 On macOS, some process information (CPU/memory usage, process state, etc) is not available:
 
 ```
